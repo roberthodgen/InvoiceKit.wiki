@@ -34,3 +34,9 @@ var document = new PdfDocument()
     .DefaultFont("Open Sans/Bold", 72f, SKColors.Blue) // font, size, and color 
     // other blocks added to the document will use the pre-configured font options...
 ```
+
+# `PdfDocument` Object
+
+Represents a PDF document with layout customization.
+
+Save via `Task SavePdfFileAsync(string fileName, CancellationToken ct = default)`.
