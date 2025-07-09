@@ -6,10 +6,19 @@ Fundamentally this exposes a `SaveAsPdfAsync(string path)` method for writing a 
 
 The PDF document renderer takes inspiration from SwiftUI's flexible layout structure: HStack and VStack are used to layout blocks horizontally or vertically, respectively. Combed with text (`TextBlock`), image (`ImageBlock`), and tables (`TableLayoutBuilder`) this provides a flexible path to building complex layouts for invoices and other documents.
 
+## `HStack` Horizontal Stack Layout
 - [ ] TODO add HStack example
+
+## `VStack` Vertical Stack Layout
 - [ ] TODO add VStack example
+
+## `TextBlock` Layout
 - [ ] TODO add TextBlock example
+
+## `ImageBlock` Layout
 - [ ] TODO add ImageBlock example
+
+## `TableLayoutBuilder` Layout
 - [ ] TODO add TableLayoutBuilder example
 
 # Text and Font Customizations
