@@ -1,7 +1,7 @@
 
 > ℹ️ **Official SkiaSharp Docs**
 >
-> Read the official [SkiaSharp Native Assets for Linux on SkiaSharp's Wiki](https://github.com/mono/SkiaSharp/wiki/SkiaSharp-Native-Assets-for-Linux) for more information. This page is included with specific examples and troubleshooting guidance.
+> Read the official [SkiaSharp Native Assets for Linux on SkiaSharp's documentation](https://github.com/mono/SkiaSharp/blob/main/documentation/linux-assets.md) for more information. This page is included with specific examples and troubleshooting guidance.
 
 # Problem
 
