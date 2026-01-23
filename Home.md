@@ -1,4 +1,4 @@
-# Invoice Kit
+# InvoiceKit
 
 > A .NET SDK for building and exporting themed PDF invoices.
 
