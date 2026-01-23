@@ -1,3 +1,7 @@
+# Invoice Kit
+
+> A .NET SDK for building and exporting themed PDF invoices.
+
 [Invoice Builder](https://github.com/roberthodgen/InvoiceKit/wiki/Invoice-Builder) is the main object for creating invoices.
 
 [PDF Document Renderer](https://github.com/roberthodgen/InvoiceKit/wiki/PDF-Document-Renderer) is a customizable PDF renderer with the ability to handle different layout types.
